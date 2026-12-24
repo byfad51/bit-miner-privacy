@@ -5,6 +5,8 @@
 **Last updated / Son güncelleme:** 24 December 2026 / 24 Aralık 2026  
 **Privacy contact / Gizlilik iletişimi:** byfad51@gmail.com
 
+**Account deletion / Hesap silme:** [Request account deletion / Hesap silme talebi](https://byfad51.github.io/bit-miner-privacy/delete-account.html)
+
 ## English
 
 This policy explains how Bit Miner handles information when you play the game or use its connected services.
